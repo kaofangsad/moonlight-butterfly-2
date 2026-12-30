@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Prepare project
         run: |
-          unzip -q -o *.zip -d mod
+          unzip -q -o moonlight-butterfly-neoforge-v4.zip -d mod
           git clone --depth 1 https://github.com/NeoForgeMDKs/MDK-1.21.1-ModDevGradle mdk
           rm -rf mdk/src/main/java mdk/src/main/resources/assets/examplemod
           cp -r mod/src/. mdk/src/
